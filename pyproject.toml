@@ -1,0 +1,14 @@
+[project]
+name = "multi-agent-content-reviewer"
+version = "0.1.0"
+description = "Multi-agent system that reviews technical content using specialized AI reviewers"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "crewai>=0.108.0,<1.0.0",
+    "crewai-tools>=0.38.0,<1.0.0",
+    "openai>=1.60.0,<2.0.0",
+    "pydantic>=2.0.0,<3.0.0",
+    "streamlit>=1.40.0,<2.0.0",
+    "python-dotenv>=1.0.0",
+]
